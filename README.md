@@ -1,6 +1,6 @@
-# Ratz HLL Vietnam Planner
+# HLL Vietnam Planner
 
-![Ratz HLL Vietnam Planner screenshot](docs/screenshot.png)
+![HLL Vietnam Planner screenshot](docs/screenshot.png)
 
 **Live demo:** https://lagerqvist123.github.io/ratz-hll-vietnam-planner/
 
