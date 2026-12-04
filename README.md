@@ -1,6 +1,6 @@
 # HLL Vietnam Planner
 
-![HLL Vietnam Planner screenshot](docs/screenshot.png)
+![HLL Vietnam Planner screenshot](docs/planner.png)
 
 **Live demo:** https://lagerqvist123.github.io/hll-vietnam-planner/
 
